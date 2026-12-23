@@ -1,0 +1,13 @@
+build/
+dist/
+.venv/
+__pycache__/
+*.exe
+*.onnx
+models/tokens.txt
+*.log
+*.wav
+*.bin
+*.sqlite*
+*.lnk
+
