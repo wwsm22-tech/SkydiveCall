@@ -1,5 +1,7 @@
 # SkydiveCall · 스카이다이브 호출 도우미
 
+[![누적 다운로드 · Total downloads](https://img.shields.io/github/downloads/wwsm22-tech/SkydiveCall/total?style=for-the-badge&color=blue)](https://github.com/wwsm22-tech/SkydiveCall/releases) [![스타 · GitHub stars](https://img.shields.io/github/stars/wwsm22-tech/SkydiveCall?style=for-the-badge)](https://github.com/wwsm22-tech/SkydiveCall/stargazers)
+
 [Windows 64비트 다운로드 · Download for Windows x64](https://github.com/wwsm22-tech/SkydiveCall/releases/download/v1.5.3/SkydiveCall-1.5.3-win-x64.zip)　·　[English](#english)
 
 두 손을 다 쓰고 있을 때도 마우스를 잡지 않고 스카이다이브를 부르고 싶어서 만들었습니다. “스카이”라고 부르고, 연결음이 나면 “계산기 열어 줘”처럼 말하면 됩니다. 일이 끝나면 매번 직접 끄러 갈 필요도 없고요.
